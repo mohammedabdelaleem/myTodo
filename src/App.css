@@ -1,0 +1,616 @@
+/* ============================================================
+   THEME VARIABLES — light (default)
+   ============================================================ */
+:root {
+  --bg-page: radial-gradient(circle at 10% 20%, #f8fafd, #e2e9f2);
+  --bg-card: #ffffff;
+  --bg-item: linear-gradient(145deg, #ffffff, #fcfdff);
+  --bg-item-hover: #ffffff;
+  --bg-header-icon: #e3f0f9;
+  --bg-count: #e7f0fa;
+  --bg-priority-1: #fef0ee;
+  --bg-priority-2: #fff5e0;
+  --bg-priority-3: #edf7f0;
+  --bg-delete: #f6faff;
+  --bg-delete-hover: #feeae9;
+  --bg-input: #f7fafd;
+  --bg-input-focus: #ffffff;
+  --bg-add: #3a7ca5;
+  --bg-add-hover: #2f6b92;
+
+  --border-card: rgba(220, 230, 245, 0.6);
+  --border-header: #e6edf6;
+  --border-item: #e2ecf7;
+  --border-item-hover: #cdddee;
+  --border-count: #cbdae9;
+  --border-priority-1: #f7d9d4;
+  --border-priority-2: #f3e2c1;
+  --border-priority-3: #c8e5d6;
+  --border-delete: #e2ecf7;
+  --border-delete-hover: #f7d6d1;
+  --border-footer: #e6edf6;
+  --border-input: #dce6f2;
+  --border-input-focus: #3a7ca5;
+
+  --text-title: #1a2c42;
+  --text-item: #1b2e45;
+  --text-count: #1f3d5c;
+  --text-priority-1: #b13e2e;
+  --text-priority-2: #9e6d1c;
+  --text-priority-3: #2e7d5e;
+  --text-priority-default: #1f4a6e;
+  --text-delete: #9aabbd;
+  --text-delete-hover: #b34a3a;
+  --text-input: #1b2e45;
+  --text-input-placeholder: #95a8bd;
+  --text-add: #ffffff;
+
+  --shadow-card: 0 18px 35px -12px rgba(0, 20, 40, 0.15),
+    0 6px 18px -8px rgba(0, 20, 30, 0.08),
+    0 0 0 1px rgba(255, 255, 255, 0.7) inset;
+  --shadow-item: 0 3px 12px rgba(0, 0, 0, 0.02),
+    0 1px 3px rgba(0, 0, 0, 0.02);
+  --shadow-item-hover: 0 6px 16px rgba(0, 20, 40, 0.04);
+  --shadow-input: 0 1px 3px rgba(0, 0, 0, 0.02);
+  --shadow-input-focus: 0 0 0 4px rgba(58, 124, 165, 0.12);
+  --shadow-add: 0 4px 12px -2px rgba(58, 124, 165, 0.35);
+  --shadow-add-hover: 0 6px 16px -2px rgba(58, 124, 165, 0.45);
+
+  --icon-header: #3a7ca5;
+  --icon-count: #3a6f93;
+}
+
+/* ============================================================
+   DARK THEME
+   ============================================================ */
+body.dark {
+  --bg-page: radial-gradient(circle at 10% 20%, #1a1f2b, #0f1420);
+  --bg-card: #1e2533;
+  --bg-item: linear-gradient(145deg, #232b3b, #1e2636);
+  --bg-item-hover: #283142;
+  --bg-header-icon: #1f3b52;
+  --bg-count: #1f2f42;
+  --bg-priority-1: #3a2222;
+  --bg-priority-2: #3a2f1e;
+  --bg-priority-3: #1e332a;
+  --bg-delete: #1e2838;
+  --bg-delete-hover: #3a2222;
+  --bg-input: #232b3b;
+  --bg-input-focus: #283142;
+  --bg-add: #4a8db5;
+  --bg-add-hover: #5a9dc5;
+
+  --border-card: rgba(60, 80, 110, 0.5);
+  --border-header: #2c394d;
+  --border-item: #2c394d;
+  --border-item-hover: #3d4f6b;
+  --border-count: #34475e;
+  --border-priority-1: #5a3330;
+  --border-priority-2: #5a4a2e;
+  --border-priority-3: #2e4e3f;
+  --border-delete: #2c394d;
+  --border-delete-hover: #5a3330;
+  --border-footer: #2c394d;
+  --border-input: #2c394d;
+  --border-input-focus: #4a8db5;
+
+  --text-title: #e4ecf7;
+  --text-item: #e4ecf7;
+  --text-count: #c9dcf0;
+  --text-priority-1: #f5a69a;
+  --text-priority-2: #f0cc8a;
+  --text-priority-3: #9ad9b8;
+  --text-priority-default: #b4cee8;
+  --text-delete: #6f829b;
+  --text-delete-hover: #f5a69a;
+  --text-input: #e4ecf7;
+  --text-input-placeholder: #6f829b;
+  --text-add: #0f1420;
+
+  --shadow-card: 0 18px 35px -12px rgba(0, 0, 0, 0.5),
+    0 6px 18px -8px rgba(0, 0, 0, 0.3),
+    0 0 0 1px rgba(255, 255, 255, 0.03) inset;
+  --shadow-item: 0 3px 12px rgba(0, 0, 0, 0.15),
+    0 1px 3px rgba(0, 0, 0, 0.1);
+  --shadow-item-hover: 0 6px 16px rgba(0, 0, 0, 0.25);
+  --shadow-input: 0 1px 3px rgba(0, 0, 0, 0.15);
+  --shadow-input-focus: 0 0 0 4px rgba(74, 141, 181, 0.2);
+  --shadow-add: 0 4px 12px -2px rgba(0, 0, 0, 0.4);
+  --shadow-add-hover: 0 6px 16px -2px rgba(0, 0, 0, 0.5);
+
+  --icon-header: #7bb8dd;
+  --icon-count: #8bb8d9;
+}
+
+/* ============================================================
+   RESET + BASE
+   ============================================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-page);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Helvetica, Arial, sans-serif;
+  padding: 1.5rem;
+  transition: background 0.3s ease;
+}
+
+/* ============================================================
+   CARD
+   ============================================================ */
+.todo-card {
+  width: 100%;
+  max-width: 680px;
+  background: var(--bg-card);
+  border-radius: 28px;
+  box-shadow: var(--shadow-card);
+  padding: 2rem;
+  transition: all 0.3s ease;
+  border: 1px solid var(--border-card);
+}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.todo-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1.5px solid var(--border-header);
+  transition: border-color 0.3s ease;
+}
+
+.todo-header h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text-title);
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  transition: color 0.3s ease;
+}
+
+.todo-header h1 i {
+  color: var(--icon-header);
+  font-size: 1.9rem;
+  background: var(--bg-header-icon);
+  padding: 0.45rem;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+  transition: all 0.3s ease;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.task-count {
+  background: var(--bg-count);
+  color: var(--text-count);
+  font-weight: 500;
+  font-size: 0.9rem;
+  padding: 0.45rem 1rem;
+  border-radius: 40px;
+  border: 1px solid var(--border-count);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+  letter-spacing: 0.01em;
+  transition: all 0.3s ease;
+}
+
+.task-count i {
+  font-size: 0.85rem;
+  color: var(--icon-count);
+  transition: color 0.3s ease;
+}
+
+.theme-toggle {
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-count);
+  color: var(--text-count);
+  border: 1px solid var(--border-count);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+  padding: 0;
+}
+
+.theme-toggle:hover {
+  background: var(--bg-item-hover);
+  color: var(--icon-header);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--border-input-focus);
+  outline-offset: 2px;
+}
+
+/* ============================================================
+   TODO LIST
+   ============================================================ */
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: var(--bg-item);
+  padding: 1rem 1.25rem;
+  border-radius: 20px;
+  border: 1px solid var(--border-item);
+  box-shadow: var(--shadow-item);
+  transition: all 0.2s ease;
+}
+
+.todo-item:hover {
+  border-color: var(--border-item-hover);
+  box-shadow: var(--shadow-item-hover);
+  background: var(--bg-item-hover);
+}
+
+.priority-number {
+  flex-shrink: 0;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 1.15rem;
+  background: var(--bg-count);
+  color: var(--text-priority-default);
+  border: 1px solid var(--border-count);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+  transition: all 0.3s ease;
+  letter-spacing: -0.01em;
+}
+
+.todo-item[data-priority='1'] .priority-number {
+  background: var(--bg-priority-1);
+  color: var(--text-priority-1);
+  border-color: var(--border-priority-1);
+}
+
+.todo-item[data-priority='2'] .priority-number {
+  background: var(--bg-priority-2);
+  color: var(--text-priority-2);
+  border-color: var(--border-priority-2);
+}
+
+.todo-item[data-priority='3'] .priority-number {
+  background: var(--bg-priority-3);
+  color: var(--text-priority-3);
+  border-color: var(--border-priority-3);
+}
+
+.todo-text {
+  flex: 1;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--text-item);
+  letter-spacing: -0.01em;
+  padding: 0.25rem 0;
+  word-break: break-word;
+  transition: color 0.3s ease;
+}
+
+.delete-btn {
+  flex-shrink: 0;
+  background: var(--bg-delete);
+  border: 1px solid var(--border-delete);
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-delete);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+  padding: 0;
+}
+
+.delete-btn i {
+  font-size: 1rem;
+}
+
+.todo-item:hover .delete-btn,
+.delete-btn:hover {
+  background: var(--bg-delete-hover);
+  color: var(--text-delete-hover);
+  border-color: var(--border-delete-hover);
+}
+
+.delete-btn:focus-visible {
+  outline: 2px solid var(--border-input-focus);
+  outline-offset: 2px;
+}
+
+/* ============================================================
+   FOOTER (input + priority + add button)
+   ============================================================ */
+.todo-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 1.5rem;
+  border-top: 1.5px dashed var(--border-footer);
+  transition: border-color 0.3s ease;
+}
+
+.todo-footer .note {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+#new-todo {
+  width: 100%;
+  padding: 0.9rem 1.25rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-input);
+  background: var(--bg-input);
+  border: 1.5px solid var(--border-input);
+  border-radius: 40px;
+  outline: none;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-input);
+}
+
+#new-todo::placeholder {
+  color: var(--text-input-placeholder);
+  font-weight: 400;
+}
+
+#new-todo:hover {
+  border-color: var(--border-input-focus);
+}
+
+#new-todo:focus {
+  background: var(--bg-input-focus);
+  border-color: var(--border-input-focus);
+  box-shadow: var(--shadow-input-focus);
+}
+
+/* priority number pill */
+.todo-footer .pr-number {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  width: 5.5rem;
+}
+
+#pr-number {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--text-input);
+  background: var(--bg-input);
+  border: 1.5px solid var(--border-input);
+  border-radius: 40px;
+  outline: none;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-input);
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+#pr-number::-webkit-outer-spin-button,
+#pr-number::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+#pr-number::placeholder {
+  color: var(--text-input-placeholder);
+  font-weight: 400;
+}
+
+#pr-number:hover {
+  border-color: var(--border-input-focus);
+}
+
+#pr-number:focus {
+  background: var(--bg-input-focus);
+  border-color: var(--border-input-focus);
+  box-shadow: var(--shadow-input-focus);
+}
+
+/* add button */
+.todo-footer .fake-add {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.5rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--text-add);
+  background: var(--bg-add);
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  box-shadow: var(--shadow-add);
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.todo-footer .fake-add i {
+  font-size: 0.95rem;
+}
+
+.todo-footer .fake-add:hover {
+  background: var(--bg-add-hover);
+  box-shadow: var(--shadow-add-hover);
+  transform: translateY(-1px);
+}
+
+.todo-footer .fake-add:active {
+  transform: translateY(0);
+}
+
+.todo-footer .fake-add:focus-visible {
+  outline: 2px solid var(--border-input-focus);
+  outline-offset: 2px;
+}
+
+/* ============================================================
+   CHECKBOX
+   ============================================================ */
+.todo-checkbox {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 2.2rem;
+  height: 2.2rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.todo-checkbox input {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+
+.todo-checkbox .checkmark {
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 50%;
+  border: 2px solid var(--border-count);
+  background: var(--bg-item);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: transparent;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.todo-checkbox .checkmark i {
+  font-size: 0.7rem;
+  transform: scale(0.6);
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.todo-checkbox:hover .checkmark {
+  border-color: var(--border-input-focus);
+}
+
+.todo-checkbox input:checked + .checkmark {
+  background: var(--bg-add);
+  border-color: var(--bg-add);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(58, 124, 165, 0.3);
+}
+
+.todo-checkbox input:checked + .checkmark i {
+  transform: scale(1);
+}
+
+.todo-checkbox input:focus-visible + .checkmark {
+  outline: 2px solid var(--border-input-focus);
+  outline-offset: 2px;
+}
+
+.todo-item:has(.todo-checkbox input:checked) .todo-text {
+  text-decoration: line-through;
+  color: var(--text-input-placeholder);
+  opacity: 0.7;
+}
+
+.todo-item:has(.todo-checkbox input:checked) .priority-number {
+  opacity: 0.55;
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 520px) {
+  body {
+    padding: 1rem;
+  }
+
+  .todo-card {
+    padding: 1.5rem;
+  }
+
+  .todo-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .priority-number {
+    width: 2.2rem;
+    height: 2.2rem;
+    font-size: 1rem;
+  }
+
+  .todo-text {
+    font-size: 0.95rem;
+  }
+
+  .delete-btn {
+    width: 2.2rem;
+    height: 2.2rem;
+  }
+
+  .todo-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .todo-footer .pr-number {
+    width: 100%;
+  }
+
+  .todo-footer .fake-add {
+    padding: 0.85rem 1.25rem;
+  }
+}
+
+.priority-number.select-none {
+  user-select: none;
+}
